@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-mim-dfm",
+  "description": "Sinbo Precision metal injection molding (MIM) DFM skill: 12-point quick screen, MM-01..MM-14 rule book, feedstock/tolerance tables, zero-dependency calculator (wall, draft, shrink, hole, size).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-mim-dfm-skill",
+  "license": "MIT",
+  "keywords": ["mim", "metal-injection-molding", "sintering", "stainless-steel", "dfm", "agent-skills"]
+}
